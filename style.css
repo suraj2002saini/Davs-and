@@ -1,0 +1,60 @@
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: rgb(228, 234, 236);
+    width: 100%;
+    padding: 10px;
+}
+
+
+header {
+        display: flex;
+        width: 30%;
+        padding: 20px;
+
+        margin-left: 40px;
+}
+
+ul{
+    position: absolute;
+    margin-top: 82px;
+    font-size: larger;
+    font-weight: 500;
+    word-spacing: 10px;
+    margin-left: 20px;
+
+}
+li{
+    letter-spacing: 1.5px;
+    list-style: square;
+}
+
+#one{
+    margin-top: 10px;
+}
+
+#two{
+    margin-top: 10px;
+}
+#three{
+    margin-top: 10px;
+}
+
+
+h1{
+    margin-bottom: 200px;
+}
+
+main{
+    border: 2px solid ;
+    padding: 20px;
+    width: 400px;
+    background-image: url(https://media.discordapp.net/attachments/1396032744429060247/1400783253199126589/faded-office.png?ex=6985be90&is=69846d10&hm=d2d823120fbfb9719a3bc8d23b24b67b9cd04b48dc40716efb6bff163a95ef1f&=&format=webp&quality=lossless&width=619&height=465);
+    height: 80%;
+    background-size: ;
+    
+}
